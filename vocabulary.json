@@ -98,5 +98,65 @@
     "it": "vincolare",
     "ja": "拘束する・制約する",
     "ex": "Le parti sono vincolate al rispetto del contratto."
+  },
+  {
+    "it": "sbucciare",
+    "ja": "皮をむく",
+    "ex": "Ho sbucciato una mela."
+  },
+  {
+    "it": "prestare",
+    "ja": "貸す",
+    "ex": "Mi presti una penna?"
+  },
+  {
+    "it": "bagnato",
+    "ja": "濡れた",
+    "ex": "Il pavimento è ancora bagnato."
+  },
+  {
+    "it": "in fondo a",
+    "ja": "〜の奥に・突き当たりに",
+    "ex": "Il bagno è in fondo al corridoio."
+  },
+  {
+    "it": "rendersi disponibile a",
+    "ja": "〜する用意があることを示す",
+    "ex": "Si è reso disponibile ad aiutare i colleghi."
+  },
+  {
+    "it": "andare incontro a",
+    "ja": "〜に直面する・〜に応える",
+    "ex": "Cerchiamo di andare incontro alle esigenze dei clienti."
+  },
+  {
+    "it": "fare presente",
+    "ja": "指摘する・伝えておく",
+    "ex": "Ho fatto presente il problema al responsabile."
+  },
+  {
+    "it": "usufruire di",
+    "ja": "〜を利用する・恩恵を受ける",
+    "ex": "Gli ospiti possono usufruire del parcheggio gratuito."
+  },
+  {
+    "it": "riscontrare",
+    "ja": "確認する・問題などを見つける",
+    "ex": "I tecnici hanno riscontrato un guasto."
+  },
+  {
+    "it": "arginare",
+    "ja": "食い止める・抑制する",
+    "ex": "Servono misure per arginare il fenomeno."
+  },
+  {
+    "it": "subordinare a",
+    "ja": "〜を条件とする・従属させる",
+    "ex": "Il pagamento è subordinato alla verifica dei documenti."
+  },
+  {
+    "it": "ottemperare a",
+    "ja": "〜に従う・義務を履行する",
+    "ex": "L'impresa deve ottemperare agli obblighi contrattuali."
   }
 ]
