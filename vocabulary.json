@@ -1,0 +1,42 @@
+[
+  {
+    "it": "passeggero",
+    "ja": "乗客",
+    "ex": "I passeggeri aspettano il treno."
+  },
+  {
+    "it": "spegnere",
+    "ja": "消す・電源を切る",
+    "ex": "Ricordati di spegnere la luce."
+  },
+  {
+    "it": "ricordarsi di",
+    "ja": "〜することを忘れない",
+    "ex": "Ricordati di chiudere la porta."
+  },
+  {
+    "it": "recupero",
+    "ja": "回復・取り戻すこと",
+    "ex": "Il recupero richiede tempo."
+  },
+  {
+    "it": "carico di lavoro",
+    "ja": "業務負担・仕事量",
+    "ex": "Il sistema riduce il carico di lavoro."
+  },
+  {
+    "it": "reputazione",
+    "ja": "評判・社会的評価",
+    "ex": "L'errore può danneggiare la reputazione."
+  },
+  {
+    "it": "inadempienza",
+    "ja": "義務の不履行",
+    "ex": "L'inadempienza può avere conseguenze."
+  },
+  {
+    "it": "interesse",
+    "ja": "関心・興味",
+    "ex": "La notizia ha suscitato molto interesse."
+  }
+]
