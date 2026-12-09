@@ -378,5 +378,65 @@
     "it": "predisporre",
     "ja": "準備する・整える",
     "ex": "L'ente ha predisposto un piano di intervento."
+  },
+  {
+    "it": "riporre",
+    "ja": "しまう、所定の場所に戻す",
+    "ex": "Riponi le chiavi nel cassetto."
+  },
+  {
+    "it": "sfogliare",
+    "ja": "ページをめくる、ざっと読む",
+    "ex": "Sfoglio il giornale mentre aspetto il treno."
+  },
+  {
+    "it": "in anticipo",
+    "ja": "前もって、予定より早く",
+    "ex": "Siamo arrivati in anticipo."
+  },
+  {
+    "it": "avere a che fare con",
+    "ja": "〜と関わりがある、〜を相手にする",
+    "ex": "Questo problema ha a che fare con il traffico."
+  },
+  {
+    "it": "fare affidamento su",
+    "ja": "〜を頼りにする",
+    "ex": "Puoi fare affidamento sui tuoi colleghi."
+  },
+  {
+    "it": "andare storto",
+    "ja": "うまくいかない",
+    "ex": "Qualcosa è andato storto durante il viaggio."
+  },
+  {
+    "it": "sbrigarsela",
+    "ja": "自力で処理する、切り抜ける",
+    "ex": "Non preoccuparti, me la sbrigo da solo."
+  },
+  {
+    "it": "trasmettere",
+    "ja": "伝える、放送する",
+    "ex": "Il documentario trasmette un messaggio importante."
+  },
+  {
+    "it": "mettere in discussione",
+    "ja": "疑問視する、再検討する",
+    "ex": "I risultati mettono in discussione le ipotesi iniziali."
+  },
+  {
+    "it": "ostacolare",
+    "ja": "妨げる",
+    "ex": "La pioggia ostacola i lavori."
+  },
+  {
+    "it": "sostenere una spesa",
+    "ja": "費用を負担する",
+    "ex": "L'impresa deve sostenere una spesa imprevista."
+  },
+  {
+    "it": "conformarsi a",
+    "ja": "〜に従う、適合する",
+    "ex": "Gli impianti devono conformarsi alle norme di sicurezza."
   }
 ]
