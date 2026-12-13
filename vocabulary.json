@@ -663,5 +663,65 @@
     "it": "finché",
     "ja": "～する間・～するまで",
     "ex": "Aspetta qui finché non torno."
+  },
+  {
+    "it": "sporgere",
+    "ja": "突き出る・申し立てる",
+    "ex": "Non sporgerti dal finestrino."
+  },
+  {
+    "it": "smentire",
+    "ja": "否定する・反証する",
+    "ex": "Il ministro ha smentito la notizia."
+  },
+  {
+    "it": "accantonare",
+    "ja": "取っておく・棚上げする",
+    "ex": "Accantoniamo una parte dello stipendio."
+  },
+  {
+    "it": "tappo",
+    "ja": "栓・キャップ",
+    "ex": "Il tappo della bottiglia è rotto."
+  },
+  {
+    "it": "coincidenza",
+    "ja": "偶然の一致・乗り継ぎ",
+    "ex": "Ho perso la coincidenza a Bologna."
+  },
+  {
+    "it": "discrepanza",
+    "ja": "不一致・食い違い",
+    "ex": "C'è una discrepanza tra i due documenti."
+  },
+  {
+    "it": "liscio",
+    "ja": "滑らかな・平らな",
+    "ex": "La superficie è liscia."
+  },
+  {
+    "it": "esaustivo",
+    "ja": "網羅的な・十分に詳しい",
+    "ex": "La risposta è stata esaustiva."
+  },
+  {
+    "it": "sprovvisto di",
+    "ja": "〜を備えていない",
+    "ex": "Il locale è sprovvisto di ascensore."
+  },
+  {
+    "it": "a stento",
+    "ja": "かろうじて",
+    "ex": "Riuscivo a stento a sentire la voce."
+  },
+  {
+    "it": "di solito",
+    "ja": "普段は・通常",
+    "ex": "Di solito prendo il treno."
+  },
+  {
+    "it": "qualora",
+    "ja": "もし〜なら",
+    "ex": "Qualora fosse necessario, interverremo."
   }
 ]
