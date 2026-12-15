@@ -783,5 +783,55 @@
     "it": "neanche",
     "ja": "〜さえもない",
     "ex": "Non ho neanche un minuto."
+  },
+  {
+    "it": "scarseggiare",
+    "ja": "不足する・乏しい",
+    "ex": "In questa zona scarseggiano i parcheggi."
+  },
+  {
+    "it": "rimedio",
+    "ja": "解決策・対処法・治療法",
+    "ex": "Dobbiamo trovare un rimedio a questo problema."
+  },
+  {
+    "it": "capiente",
+    "ja": "容量が大きい・収容力がある",
+    "ex": "Cerco uno zaino capiente."
+  },
+  {
+    "it": "dappertutto",
+    "ja": "至るところに・どこにでも",
+    "ex": "Ho cercato dappertutto, ma non ho trovato le chiavi."
+  },
+  {
+    "it": "rintracciare",
+    "ja": "探し出す・所在を突き止める",
+    "ex": "La polizia ha rintracciato il proprietario."
+  },
+  {
+    "it": "accogliere",
+    "ja": "迎え入れる・受け入れる",
+    "ex": "Il Comune ha accolto la richiesta."
+  },
+  {
+    "it": "deroga",
+    "ja": "例外措置・適用除外",
+    "ex": "È stata concessa una deroga."
+  },
+  {
+    "it": "resto",
+    "ja": "残り・お釣り",
+    "ex": "Può tenere il resto."
+  },
+  {
+    "it": "agevole",
+    "ja": "容易な・苦労なくできる",
+    "ex": "L'accesso è agevole."
+  },
+  {
+    "it": "man mano",
+    "ja": "徐々に・～するにつれて",
+    "ex": "Man mano che leggo, capisco meglio."
   }
 ]
