@@ -1328,5 +1328,65 @@
     "it": "rischiare di",
     "ja": "〜しかねない・〜する恐れがある",
     "ex": "Il ritardo rischia di vanificare mesi di lavoro."
+  },
+  {
+    "it": "imparare a",
+    "ja": "〜できるようになる・習得する",
+    "ex": "Ho imparato a guidare."
+  },
+  {
+    "it": "memorizzare",
+    "ja": "記憶する・暗記する",
+    "ex": "Vorrei memorizzare queste parole."
+  },
+  {
+    "it": "esprimere",
+    "ja": "〜を表現する",
+    "ex": "Vorrei riuscire a esprimere più cose."
+  },
+  {
+    "it": "esprimersi",
+    "ja": "自分の考え・気持ちを表す",
+    "ex": "Vorrei esprimermi in italiano in modo naturale."
+  },
+  {
+    "it": "ampliare il proprio vocabolario",
+    "ja": "語彙を増やす",
+    "ex": "Cerco di ampliare il mio vocabolario ogni giorno."
+  },
+  {
+    "it": "portare avanti",
+    "ja": "進める・推進する",
+    "ex": "Dobbiamo portare avanti il progetto."
+  },
+  {
+    "it": "essere promosso",
+    "ja": "昇任する・合格する",
+    "ex": "Quest'anno sono stato promosso."
+  },
+  {
+    "it": "avere responsabilità",
+    "ja": "責任がある",
+    "ex": "Adesso ho maggiori responsabilità."
+  },
+  {
+    "it": "assumersi una responsabilità",
+    "ja": "責任を引き受ける",
+    "ex": "Devo assumermi questa responsabilità."
+  },
+  {
+    "it": "prendere l'iniziativa",
+    "ja": "主体的に行動する",
+    "ex": "È il momento di prendere l'iniziativa."
+  },
+  {
+    "it": "ottenere risultati concreti",
+    "ja": "具体的な成果を上げる",
+    "ex": "Vorrei ottenere risultati concreti."
+  },
+  {
+    "it": "lasciare stare",
+    "ja": "放っておく・そのままにする",
+    "ex": "Mi ha chiesto di lasciarlo stare."
   }
 ]
