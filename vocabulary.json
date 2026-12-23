@@ -838,5 +838,495 @@
     "it": "affollarsi",
     "ja": "混み合う、群がる",
     "ex": "La piazza si affolla verso sera."
+  },
+  {
+    "it": "ritardo",
+    "ja": "遅れ・遅延",
+    "ex": "Il ritardo del treno è di dieci minuti."
+  },
+  {
+    "it": "sopralluogo",
+    "ja": "現地調査・現地確認",
+    "ex": "Domani faremo un sopralluogo."
+  },
+  {
+    "it": "preavviso",
+    "ja": "事前通知・予告",
+    "ex": "Ci hanno avvisati con poco preavviso."
+  },
+  {
+    "it": "a patto che",
+    "ja": "〜という条件で",
+    "ex": "Puoi restare a patto che tu faccia silenzio."
+  },
+  {
+    "it": "disponibile a",
+    "ja": "〜する意思・用意がある",
+    "ex": "Sono disponibile a collaborare."
+  },
+  {
+    "it": "a malincuore",
+    "ja": "しぶしぶ・気が進まないまま",
+    "ex": "Ha accettato a malincuore."
+  },
+  {
+    "it": "svolta",
+    "ja": "転換点・転機",
+    "ex": "L'apertura della stazione rappresenta una svolta per il quartiere."
+  },
+  {
+    "it": "agevolmente",
+    "ja": "容易に・難なく",
+    "ex": "Si può accedere agevolmente al servizio."
+  },
+  {
+    "it": "ingombrante",
+    "ja": "かさばる・場所を取る",
+    "ex": "Questa valigia è un po' ingombrante."
+  },
+  {
+    "it": "procurarsi",
+    "ja": "調達する・手に入れる",
+    "ex": "Devo procurarmi i documenti necessari."
+  },
+  {
+    "it": "scongiurare",
+    "ja": "未然に防ぐ・回避する",
+    "ex": "Dobbiamo agire subito per scongiurare il peggio."
+  },
+  {
+    "it": "comportare",
+    "ja": "伴う・もたらす",
+    "ex": "La modifica potrebbe comportare costi aggiuntivi."
+  },
+  {
+    "it": "consentire a qualcuno di",
+    "ja": "人が〜することを可能にする",
+    "ex": "Il servizio consente agli utenti di risparmiare tempo."
+  },
+  {
+    "it": "destinare a",
+    "ja": "〜に充てる・割り当てる",
+    "ex": "Il Comune ha destinato fondi alla manutenzione delle strade."
+  },
+  {
+    "it": "suscitare",
+    "ja": "感情・反応を引き起こす",
+    "ex": "La notizia ha suscitato molte polemiche."
+  },
+  {
+    "it": "incidere su",
+    "ja": "〜に影響を及ぼす",
+    "ex": "L'aumento dei prezzi incide sulle spese delle famiglie."
+  },
+  {
+    "it": "riguardare",
+    "ja": "〜に関係する・〜に関する",
+    "ex": "La disposizione riguarda gli edifici pubblici."
+  },
+  {
+    "it": "entro",
+    "ja": "〜までに・〜以内に",
+    "ex": "Devi presentare la domanda entro venerdì."
+  },
+  {
+    "it": "fino a",
+    "ja": "〜まで（継続）",
+    "ex": "Il negozio rimane aperto fino alle otto."
+  },
+  {
+    "it": "valigia",
+    "ja": "スーツケース",
+    "ex": "Mi serve una valigia più capiente."
+  },
+  {
+    "it": "fare la valigia",
+    "ja": "荷造りする",
+    "ex": "Devo fare la valigia prima di partire."
+  },
+  {
+    "it": "disfare la valigia",
+    "ja": "荷ほどきする",
+    "ex": "Non ho ancora disfatto la valigia."
+  },
+  {
+    "it": "vigilia",
+    "ja": "前日・前夜",
+    "ex": "Ci vediamo alla vigilia di Natale."
+  },
+  {
+    "it": "in vigore",
+    "ja": "施行中・有効な（規則等）",
+    "ex": "Il regolamento è tuttora in vigore."
+  },
+  {
+    "it": "entrare in vigore",
+    "ja": "施行される・発効する",
+    "ex": "La nuova norma entrerà in vigore il primo gennaio."
+  },
+  {
+    "it": "valido",
+    "ja": "有効な",
+    "ex": "Il biglietto è valido fino a domani."
+  },
+  {
+    "it": "impianto",
+    "ja": "設備・装置",
+    "ex": "L'impianto di riscaldamento è fuori servizio."
+  },
+  {
+    "it": "manutenzione",
+    "ja": "維持管理・点検整備",
+    "ex": "L'ascensore richiede una manutenzione periodica."
+  },
+  {
+    "it": "periodico",
+    "ja": "定期的な",
+    "ex": "Facciamo controlli periodici."
+  },
+  {
+    "it": "pensionato",
+    "ja": "年金生活者・退職者",
+    "ex": "I partecipanti erano perlopiù pensionati."
+  },
+  {
+    "it": "ben attrezzato",
+    "ja": "設備が充実した",
+    "ex": "È un campeggio ben attrezzato."
+  },
+  {
+    "it": "provvisto di",
+    "ja": "〜を備えている",
+    "ex": "La camera è provvista di aria condizionata."
+  },
+  {
+    "it": "dotato di",
+    "ja": "〜を備えている",
+    "ex": "L'edificio è dotato di ascensore."
+  },
+  {
+    "it": "divieto di sosta",
+    "ja": "駐車禁止",
+    "ex": "Il Comune ha disposto un divieto di sosta temporaneo."
+  },
+  {
+    "it": "deroga temporanea",
+    "ja": "一時的な例外措置",
+    "ex": "I residenti hanno chiesto una deroga temporanea al divieto di sosta."
+  },
+  {
+    "it": "concedere",
+    "ja": "許可する・与える",
+    "ex": "Il Comune ha concesso una deroga."
+  },
+  {
+    "it": "respingere",
+    "ja": "拒否する・却下する・押し返す",
+    "ex": "Il Comune ha respinto la richiesta."
+  },
+  {
+    "it": "spingere",
+    "ja": "押す・促す",
+    "ex": "Spingi la porta per aprirla."
+  },
+  {
+    "it": "permesso",
+    "ja": "許可・許可証",
+    "ex": "Dobbiamo rinnovare il permesso."
+  },
+  {
+    "it": "rinnovare",
+    "ja": "更新する・新しくする",
+    "ex": "Il permesso va rinnovato entro fine mese."
+  },
+  {
+    "it": "costi aggiuntivi",
+    "ja": "追加費用",
+    "ex": "Ci sono costi aggiuntivi per il bagaglio?"
+  },
+  {
+    "it": "come previsto",
+    "ja": "予定どおり",
+    "ex": "I lavori sono cominciati come previsto."
+  },
+  {
+    "it": "del previsto",
+    "ja": "予定・予想より",
+    "ex": "Siamo arrivati prima del previsto."
+  },
+  {
+    "it": "finora",
+    "ja": "これまでのところ",
+    "ex": "Finora abbiamo ricevuto solo due richieste."
+  },
+  {
+    "it": "per ora",
+    "ja": "今のところ",
+    "ex": "Per ora non ci sono problemi."
+  },
+  {
+    "it": "materiale",
+    "ja": "材料・資材",
+    "ex": "I materiali necessari scarseggiano."
+  },
+  {
+    "it": "bagagliaio",
+    "ja": "車のトランク",
+    "ex": "Il bagagliaio è molto capiente."
+  },
+  {
+    "it": "a malapena",
+    "ja": "かろうじて・やっと",
+    "ex": "Riuscivo a malapena a sentirlo."
+  },
+  {
+    "it": "essere a pezzi",
+    "ja": "ヘトヘトである",
+    "ex": "Oggi sono a pezzi per il lavoro."
+  },
+  {
+    "it": "non mi va di",
+    "ja": "〜する気になれない",
+    "ex": "Stasera non mi va di cucinare."
+  },
+  {
+    "it": "mangiare fuori",
+    "ja": "外食する",
+    "ex": "Allora, mangiamo fuori?"
+  },
+  {
+    "it": "pieno da scoppiare",
+    "ja": "お腹がはち切れそう",
+    "ex": "Sono pieno da scoppiare!"
+  },
+  {
+    "it": "offro io",
+    "ja": "私がおごるよ",
+    "ex": "Stasera offro io!"
+  },
+  {
+    "it": "fare due passi",
+    "ja": "ちょっと散歩する",
+    "ex": "Facciamo due passi dopo cena?"
+  },
+  {
+    "it": "non vedere l'ora di",
+    "ja": "〜するのが待ち遠しい",
+    "ex": "Non vedo l'ora di partire."
+  },
+  {
+    "it": "prendersela comoda",
+    "ja": "のんびりする・マイペースにやる",
+    "ex": "Domani me la prendo comoda."
+  },
+  {
+    "it": "dormire fino a tardi",
+    "ja": "朝寝坊する",
+    "ex": "Domani vorrei dormire fino a tardi."
+  },
+  {
+    "it": "stare alzato fino a tardi",
+    "ja": "夜更かしする",
+    "ex": "Ieri sono stato alzato fino a tardi."
+  },
+  {
+    "it": "una volta tanto",
+    "ja": "たまには",
+    "ex": "Una volta tanto, riposiamoci."
+  },
+  {
+    "it": "meno male che",
+    "ja": "〜してよかった・幸い〜",
+    "ex": "Meno male che ho prenotato!"
+  },
+  {
+    "it": "non sapere se",
+    "ja": "〜するか迷う",
+    "ex": "Non so se portarla con me."
+  },
+  {
+    "it": "migliorare",
+    "ja": "改善する・向上する",
+    "ex": "Vogliamo migliorare i trasporti pubblici."
+  },
+  {
+    "it": "miglioramento",
+    "ja": "改善・向上",
+    "ex": "Hanno destinato fondi al miglioramento del servizio."
+  },
+  {
+    "it": "di quanto sembri",
+    "ja": "見た目より",
+    "ex": "È più capiente di quanto sembri."
+  },
+  {
+    "it": "sporco",
+    "ja": "汚れた・汚い",
+    "ex": "Non lasciare i vestiti sporchi sul pavimento."
+  },
+  {
+    "it": "stare largo",
+    "ja": "サイズがゆるい",
+    "ex": "Questa gonna mi sta larga."
+  },
+  {
+    "it": "ma quando mai",
+    "ja": "いやいや、そんなわけない",
+    "ex": "Ma quando mai! Non è vero."
+  },
+  {
+    "it": "ma figurati",
+    "ja": "とんでもない・そんなわけない（文脈による）",
+    "ex": "Ma figurati, non mi sono offeso!"
+  },
+  {
+    "it": "non può essere",
+    "ja": "そんなはずがない",
+    "ex": "Non può essere!"
+  },
+  {
+    "it": "sbrigare",
+    "ja": "用事などを片付ける",
+    "ex": "Devo sbrigare alcune pratiche."
+  },
+  {
+    "it": "sbrigarsi",
+    "ja": "急ぐ",
+    "ex": "Sbrigati, altrimenti perdiamo il treno."
+  },
+  {
+    "it": "a condizione che",
+    "ja": "〜という条件で",
+    "ex": "Accetto a condizione che non ci siano costi aggiuntivi."
+  },
+  {
+    "it": "affrontare",
+    "ja": "立ち向かう・対処する",
+    "ex": "Dobbiamo affrontare il problema con calma."
+  },
+  {
+    "it": "attrezzato",
+    "ja": "設備の整った",
+    "ex": "La cucina è ben attrezzata."
+  },
+  {
+    "it": "chiunque",
+    "ja": "誰でも",
+    "ex": "Chiunque può partecipare."
+  },
+  {
+    "it": "nazionalità",
+    "ja": "国籍",
+    "ex": "Il servizio è aperto a tutti, a prescindere dalla nazionalità."
+  },
+  {
+    "it": "disposizione",
+    "ja": "規定・指示",
+    "ex": "Tutti devono rispettare le disposizioni di sicurezza."
+  },
+  {
+    "it": "rispettare",
+    "ja": "守る・尊重する",
+    "ex": "Bisogna rispettare le regole."
+  },
+  {
+    "it": "aggiuntivo",
+    "ja": "追加の",
+    "ex": "Non ci sono spese aggiuntive."
+  },
+  {
+    "it": "ulteriore",
+    "ja": "さらなる・追加の",
+    "ex": "Ci saranno ulteriori disagi."
+  },
+  {
+    "it": "restituire",
+    "ja": "返却する・返す",
+    "ex": "Devo restituire la chiave entro domani."
+  },
+  {
+    "it": "prenotazione",
+    "ja": "予約",
+    "ex": "Ho cancellato la prenotazione."
+  },
+  {
+    "it": "cancellazione",
+    "ja": "取り消し・キャンセル",
+    "ex": "Quali sono le condizioni di cancellazione?"
+  },
+  {
+    "it": "fuori servizio",
+    "ja": "使用停止中・故障中",
+    "ex": "L'ascensore è fuori servizio."
+  },
+  {
+    "it": "mi si chiudono gli occhi",
+    "ja": "眠くて目が閉じそう",
+    "ex": "Sono così stanco che mi si chiudono gli occhi."
+  },
+  {
+    "it": "facciamo a metà",
+    "ja": "割り勘にしよう",
+    "ex": "Facciamo a metà per la cena."
+  },
+  {
+    "it": "avere voglia di",
+    "ja": "〜したい気分である",
+    "ex": "Non ho voglia di cucinare."
+  },
+  {
+    "it": "bagaglio a mano",
+    "ja": "機内持ち込み手荷物",
+    "ex": "Posso portare questa valigia come bagaglio a mano?"
+  },
+  {
+    "it": "a persona",
+    "ja": "一人あたり",
+    "ex": "Quanto costa la colazione a persona?"
+  },
+  {
+    "it": "mezzogiorno",
+    "ja": "正午",
+    "ex": "Devo lasciare la camera entro mezzogiorno."
+  },
+  {
+    "it": "presso",
+    "ja": "〜において・〜のところで",
+    "ex": "Lavora presso un'azienda privata."
+  },
+  {
+    "it": "lasciare una recensione",
+    "ja": "レビューを投稿する",
+    "ex": "Vorrei lasciare una recensione."
+  },
+  {
+    "it": "violazione di dati",
+    "ja": "データ侵害・情報漏えい",
+    "ex": "L'azienda ha segnalato una violazione di dati."
+  },
+  {
+    "it": "fornitore terzo",
+    "ja": "第三者のサービス提供事業者",
+    "ex": "Il servizio è gestito da un fornitore terzo."
+  },
+  {
+    "it": "esposto a",
+    "ja": "〜にさらされた",
+    "ex": "I dati sono stati esposti a un rischio."
+  },
+  {
+    "it": "portarsi dietro",
+    "ja": "〜を持っていく・持ち歩く",
+    "ex": "Non so se portarmi dietro questa giacca."
+  },
+  {
+    "it": "ingombrare",
+    "ja": "場所を取る",
+    "ex": "Questa borsa non ingombra molto."
+  },
+  {
+    "it": "rischiare di",
+    "ja": "〜しかねない・〜する恐れがある",
+    "ex": "Il ritardo rischia di vanificare mesi di lavoro."
   }
 ]
