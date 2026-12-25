@@ -1388,5 +1388,680 @@
     "it": "lasciare stare",
     "ja": "放っておく・そのままにする",
     "ex": "Mi ha chiesto di lasciarlo stare."
+  },
+  {
+    "it": "volerci",
+    "ja": "（時間・物が）かかる、必要である",
+    "ex": "Ci vogliono venti minuti per arrivare alla stazione."
+  },
+  {
+    "it": "in realtà",
+    "ja": "実は、実際には",
+    "ex": "In realtà non è così lontano."
+  },
+  {
+    "it": "a piedi",
+    "ja": "徒歩で",
+    "ex": "Andiamo a piedi."
+  },
+  {
+    "it": "in piedi",
+    "ja": "立った状態で",
+    "ex": "Sono rimasto in piedi per un'ora."
+  },
+  {
+    "it": "ben",
+    "ja": "（数値を強調して）実に、なんと",
+    "ex": "Abbiamo aspettato ben trenta minuti."
+  },
+  {
+    "it": "andata",
+    "ja": "行き、往路",
+    "ex": "Il viaggio di andata dura due ore."
+  },
+  {
+    "it": "ritorno",
+    "ja": "帰り、復路",
+    "ex": "Il viaggio di ritorno è stato tranquillo."
+  },
+  {
+    "it": "all'andata",
+    "ja": "行きには、往路では",
+    "ex": "All'andata abbiamo preso il treno."
+  },
+  {
+    "it": "al ritorno",
+    "ja": "帰りに、復路では",
+    "ex": "Al ritorno prenderemo un taxi."
+  },
+  {
+    "it": "andata e ritorno",
+    "ja": "往復",
+    "ex": "Vorrei un biglietto di andata e ritorno."
+  },
+  {
+    "it": "appena",
+    "ja": "～するとすぐに、～したばかり",
+    "ex": "Appena arrivo, ti chiamo."
+  },
+  {
+    "it": "cominciare a",
+    "ja": "～し始める",
+    "ex": "Ha cominciato a piovere."
+  },
+  {
+    "it": "fradicio",
+    "ja": "ずぶ濡れの",
+    "ex": "Siamo tornati a casa fradici."
+  },
+  {
+    "it": "a quest'ora",
+    "ja": "今頃、この時間には",
+    "ex": "A quest'ora dovremmo essere a casa."
+  },
+  {
+    "it": "fare male",
+    "ja": "痛む、痛みを引き起こす",
+    "ex": "Mi fa male la schiena."
+  },
+  {
+    "it": "così tanto",
+    "ja": "それほどたくさん、こんなにも",
+    "ex": "Non pensavo di dover camminare così tanto."
+  },
+  {
+    "it": "mancare",
+    "ja": "欠けている、（時間が）残っている",
+    "ex": "Mancano dieci minuti alla partenza."
+  },
+  {
+    "it": "prossimo",
+    "ja": "次の、近い",
+    "ex": "Ci vediamo la settimana prossima."
+  },
+  {
+    "it": "ti va di",
+    "ja": "～しない？、～したい？",
+    "ex": "Ti va di prendere un caffè?"
+  },
+  {
+    "it": "da qualche parte",
+    "ja": "どこかで、どこかに",
+    "ex": "Possiamo sederci da qualche parte."
+  },
+  {
+    "it": "ovunque",
+    "ja": "どこでも、至るところに",
+    "ex": "Ci sono turisti ovunque."
+  },
+  {
+    "it": "da nessuna parte",
+    "ja": "どこにも（否定文）",
+    "ex": "Non voglio andare da nessuna parte."
+  },
+  {
+    "it": "anche perché",
+    "ja": "～という理由もあるし",
+    "ex": "Resto a casa, anche perché piove."
+  },
+  {
+    "it": "mi va bene",
+    "ja": "それでいいよ",
+    "ex": "Alle sette? Mi va bene."
+  },
+  {
+    "it": "bella idea",
+    "ja": "いい考えだね",
+    "ex": "Una passeggiata? Bella idea!"
+  },
+  {
+    "it": "ci sto",
+    "ja": "乗った、いいよ（提案への同意）",
+    "ex": "Andiamo al cinema? Ci sto!"
+  },
+  {
+    "it": "perché no",
+    "ja": "いいんじゃない？、なぜだめなの？",
+    "ex": "Una pizza stasera? Perché no?"
+  },
+  {
+    "it": "stavolta",
+    "ja": "今回は、今度は",
+    "ex": "Stavolta pago io."
+  },
+  {
+    "it": "pagare",
+    "ja": "支払う（直接目的語を取る）",
+    "ex": "Pago il conto alla cassa."
+  },
+  {
+    "it": "oddio",
+    "ja": "うわっ、大変！",
+    "ex": "Oddio, ho dimenticato le chiavi!"
+  },
+  {
+    "it": "cavolo",
+    "ja": "しまった、やばい！（くだけた感嘆）",
+    "ex": "Cavolo, è già tardi!"
+  },
+  {
+    "it": "accidenti",
+    "ja": "しまった、なんてこった！",
+    "ex": "Accidenti, ho perso il treno!"
+  },
+  {
+    "it": "fare in tempo a",
+    "ja": "～するのに間に合う",
+    "ex": "Facciamo ancora in tempo a prendere il treno?"
+  },
+  {
+    "it": "a proposito",
+    "ja": "ところで、そういえば",
+    "ex": "A proposito, quando parti?"
+  },
+  {
+    "it": "se non sbaglio",
+    "ja": "間違っていなければ、確か",
+    "ex": "Se non sbaglio, il museo chiude alle sei."
+  },
+  {
+    "it": "se non ricordo male",
+    "ja": "記憶違いでなければ、確か",
+    "ex": "Se non ricordo male, ci siamo già incontrati."
+  },
+  {
+    "it": "mi pare che",
+    "ja": "～のように思う（＋接続法）",
+    "ex": "Mi pare che sia già chiuso."
+  },
+  {
+    "it": "binario",
+    "ja": "（鉄道の）番線、線路",
+    "ex": "Il treno parte dal binario tre."
+  },
+  {
+    "it": "per sicurezza",
+    "ja": "念のため",
+    "ex": "Porta un ombrello per sicurezza."
+  },
+  {
+    "it": "ricontrollare",
+    "ja": "もう一度確認する",
+    "ex": "Puoi ricontrollare l'orario?"
+  },
+  {
+    "it": "cambiare",
+    "ja": "変える、変わる",
+    "ex": "È cambiato il binario."
+  },
+  {
+    "it": "spostare",
+    "ja": "移動させる、予定を変更する",
+    "ex": "Abbiamo spostato la riunione a domani."
+  },
+  {
+    "it": "rimanere ad aspettare",
+    "ja": "その場に残って待つ",
+    "ex": "Siamo rimasti ad aspettare alla fermata."
+  },
+  {
+    "it": "accorgersi di",
+    "ja": "～に気づく",
+    "ex": "Mi sono accorto dell'errore."
+  },
+  {
+    "it": "poco fa",
+    "ja": "少し前に、さっき",
+    "ex": "È uscito poco fa."
+  },
+  {
+    "it": "un attimo fa",
+    "ja": "ついさっき",
+    "ex": "L'ho visto un attimo fa."
+  },
+  {
+    "it": "proprio adesso",
+    "ja": "たった今、まさに今",
+    "ex": "È arrivato proprio adesso."
+  },
+  {
+    "it": "a dire il vero",
+    "ja": "実を言うと",
+    "ex": "A dire il vero, non lo conosco."
+  },
+  {
+    "it": "man mano che",
+    "ja": "～するにつれて、～するに従って",
+    "ex": "Man mano che studi, diventi più sicuro."
+  },
+  {
+    "it": "sopraggiungere",
+    "ja": "後から生じる、不意に発生する",
+    "ex": "Durante i lavori sono sopraggiunte alcune difficoltà."
+  },
+  {
+    "it": "essere dovuto a",
+    "ja": "～に起因する、～による",
+    "ex": "Il ritardo è dovuto al maltempo."
+  },
+  {
+    "it": "essere composto da",
+    "ja": "～で構成される",
+    "ex": "Il gruppo è composto da cinque persone."
+  },
+  {
+    "it": "avere il tempo di",
+    "ja": "～する時間がある",
+    "ex": "Non ho avuto il tempo di pranzare."
+  },
+  {
+    "it": "soluzione",
+    "ja": "解決策、解答",
+    "ex": "Dobbiamo trovare una soluzione."
+  },
+  {
+    "it": "domanda",
+    "ja": "質問、問い",
+    "ex": "Vorrei fare una domanda."
+  },
+  {
+    "it": "dubbio",
+    "ja": "疑い、疑念",
+    "ex": "Ho qualche dubbio su questa proposta."
+  },
+  {
+    "it": "interrogativo",
+    "ja": "疑問、検討すべき問題点",
+    "ex": "Questa decisione suscita molti interrogativi."
+  },
+  {
+    "it": "sollevare interrogativi",
+    "ja": "疑問を投げかける",
+    "ex": "La nuova scoperta solleva diversi interrogativi."
+  },
+  {
+    "it": "rinviare",
+    "ja": "延期する",
+    "ex": "Hanno rinviato la riunione a lunedì."
+  },
+  {
+    "it": "rinvio",
+    "ja": "延期",
+    "ex": "Il rinvio comporta costi aggiuntivi."
+  },
+  {
+    "it": "rinnovo",
+    "ja": "更新",
+    "ex": "Il rinnovo del contratto è previsto a giugno."
+  },
+  {
+    "it": "annullare",
+    "ja": "取り消す、中止する",
+    "ex": "Hanno annullato il concerto."
+  },
+  {
+    "it": "annullamento",
+    "ja": "取り消し、中止",
+    "ex": "L'annullamento del volo è stato improvviso."
+  },
+  {
+    "it": "sospendere",
+    "ja": "一時中断する、停止する",
+    "ex": "Hanno sospeso i lavori."
+  },
+  {
+    "it": "sospensione",
+    "ja": "中断、停止",
+    "ex": "La sospensione dei lavori è temporanea."
+  },
+  {
+    "it": "interessare",
+    "ja": "（人の）興味を引く、関心がある",
+    "ex": "Mi interessa la storia."
+  },
+  {
+    "it": "interessarsi a",
+    "ja": "～に関心を持つ、興味を持つ",
+    "ex": "Mi interesso alla cultura italiana."
+  },
+  {
+    "it": "incartare",
+    "ja": "紙で包む、包装する",
+    "ex": "Può incartare il regalo, per favore?"
+  },
+  {
+    "it": "fiocco",
+    "ja": "蝶結びのリボン、ちょう結び、ひら（雪など）",
+    "ex": "Ho messo un fiocco rosso sul pacco."
+  },
+  {
+    "it": "azzeccato",
+    "ja": "ぴったりの、的を射た、的確な",
+    "ex": "È stata una scelta azzeccata."
+  },
+  {
+    "it": "azzeccare",
+    "ja": "的中させる、うまく選ぶ",
+    "ex": "Hai azzeccato il regalo."
+  },
+  {
+    "it": "essere indeciso tra",
+    "ja": "～の間で迷っている",
+    "ex": "Sono indeciso tra due libri."
+  },
+  {
+    "it": "essere indeciso su",
+    "ja": "～について決めかねている",
+    "ex": "Sono indeciso su cosa fare."
+  },
+  {
+    "it": "fino all'ultimo",
+    "ja": "最後の最後まで",
+    "ex": "Sono rimasto indeciso fino all'ultimo."
+  },
+  {
+    "it": "fare bene a",
+    "ja": "～して正解である、～してよかった",
+    "ex": "Hai fatto bene a prenotare."
+  },
+  {
+    "it": "avere ragione",
+    "ja": "正しい、言うとおりである",
+    "ex": "Avevi ragione!"
+  },
+  {
+    "it": "al completo",
+    "ja": "満員、満席、満室",
+    "ex": "Il ristorante è già al completo."
+  },
+  {
+    "it": "leggero",
+    "ja": "軽い、（料理などが）あっさりした",
+    "ex": "Questa zuppa è leggera."
+  },
+  {
+    "it": "già che",
+    "ja": "せっかく～だし、～するついでに",
+    "ex": "Già che sei qui, aiutami."
+  },
+  {
+    "it": "dividersi",
+    "ja": "分け合う",
+    "ex": "Ci dividiamo il dolce?"
+  },
+  {
+    "it": "cucchiaio",
+    "ja": "スプーン",
+    "ex": "Mi serve un cucchiaio."
+  },
+  {
+    "it": "cucchiaino",
+    "ja": "小さなスプーン、ティースプーン",
+    "ex": "Può portarmi un cucchiaino?"
+  },
+  {
+    "it": "forchetta",
+    "ja": "フォーク",
+    "ex": "Mi è caduta la forchetta."
+  },
+  {
+    "it": "coltello",
+    "ja": "ナイフ",
+    "ex": "Può portarmi un altro coltello?"
+  },
+  {
+    "it": "tovagliolo",
+    "ja": "ナプキン",
+    "ex": "Posso avere un tovagliolo?"
+  },
+  {
+    "it": "cannuccia",
+    "ja": "ストロー",
+    "ex": "Bevo il succo con una cannuccia."
+  },
+  {
+    "it": "cadere",
+    "ja": "落ちる、転ぶ",
+    "ex": "Mi è caduto il telefono."
+  },
+  {
+    "it": "far cadere",
+    "ja": "落とす、転倒させる",
+    "ex": "Ho fatto cadere il bicchiere."
+  },
+  {
+    "it": "per terra",
+    "ja": "床に、地面に",
+    "ex": "Ho trovato una moneta per terra."
+  },
+  {
+    "it": "conto",
+    "ja": "勘定、会計、伝票",
+    "ex": "Il conto, per favore."
+  },
+  {
+    "it": "far notare",
+    "ja": "人に何かを指摘する、気づかせる",
+    "ex": "Mi ha fatto notare un errore."
+  },
+  {
+    "it": "cassetto",
+    "ja": "引き出し",
+    "ex": "Le chiavi sono nel cassetto."
+  },
+  {
+    "it": "umido",
+    "ja": "湿った、湿気の多い",
+    "ex": "L'asciugamano è ancora umido."
+  },
+  {
+    "it": "copertura",
+    "ja": "覆い、補償範囲、通信範囲、財源の裏付け",
+    "ex": "In questa zona la copertura di rete è scarsa."
+  },
+  {
+    "it": "contestualmente",
+    "ja": "同時に、同じ手続・機会に（contestualmente a）",
+    "ex": "Il pagamento avviene contestualmente alla firma."
+  },
+  {
+    "it": "non fa niente",
+    "ja": "大丈夫、気にしないで",
+    "ex": "Scusa per il ritardo! Non fa niente."
+  },
+  {
+    "it": "tanto vale",
+    "ja": "いっそ～した方がいい、どうせなら～しよう（＋不定詞）",
+    "ex": "Tanto vale andare a piedi."
+  },
+  {
+    "it": "scarso",
+    "ja": "乏しい、不十分な",
+    "ex": "La copertura di rete è scarsa."
+  },
+  {
+    "it": "rete",
+    "ja": "網、ネットワーク、通信網",
+    "ex": "La rete non funziona bene."
+  },
+  {
+    "it": "cellulare",
+    "ja": "携帯電話",
+    "ex": "Ho dimenticato il cellulare a casa."
+  },
+  {
+    "it": "calcolo",
+    "ja": "計算",
+    "ex": "Il calcolo è corretto."
+  },
+  {
+    "it": "calcolatrice",
+    "ja": "電卓",
+    "ex": "Ho bisogno di una calcolatrice."
+  },
+  {
+    "it": "maglia",
+    "ja": "ニット、（スポーツなどの）シャツ",
+    "ex": "Indossa una maglia rossa."
+  },
+  {
+    "it": "maglietta",
+    "ja": "Tシャツ",
+    "ex": "Ho comprato una maglietta nuova."
+  },
+  {
+    "it": "camicia",
+    "ja": "シャツ（襟付きなど）",
+    "ex": "Indossa una camicia bianca."
+  },
+  {
+    "it": "asciutto",
+    "ja": "乾いた",
+    "ex": "Il bucato è finalmente asciutto."
+  },
+  {
+    "it": "adottare",
+    "ja": "採用する、導入する",
+    "ex": "L'azienda ha adottato nuove misure."
+  },
+  {
+    "it": "dividere",
+    "ja": "分ける、分割する",
+    "ex": "Dividiamo il costo a metà."
+  },
+  {
+    "it": "stare per",
+    "ja": "今にも～しようとしている、～するところだ",
+    "ex": "Sta per piovere."
+  },
+  {
+    "it": "sembrare",
+    "ja": "～のように見える、思われる",
+    "ex": "Sembra che stia per piovere."
+  },
+  {
+    "it": "chiaro",
+    "ja": "明るい、色が薄い、明確な",
+    "ex": "Ha i capelli chiari."
+  },
+  {
+    "it": "scuro",
+    "ja": "暗い、色が濃い",
+    "ex": "Il cielo è scuro."
+  },
+  {
+    "it": "biondo",
+    "ja": "金髪の、金色の",
+    "ex": "Ha i capelli biondi."
+  },
+  {
+    "it": "castano",
+    "ja": "栗色の、茶色の",
+    "ex": "Ha i capelli castani."
+  },
+  {
+    "it": "brizzolato",
+    "ja": "白髪交じりの",
+    "ex": "Ha i capelli brizzolati."
+  },
+  {
+    "it": "tinto",
+    "ja": "染めた、染色した",
+    "ex": "Ha i capelli tinti."
+  },
+  {
+    "it": "mi sa che",
+    "ja": "～みたいだ、～だと思う（口語）",
+    "ex": "Mi sa che tra poco piove."
+  },
+  {
+    "it": "te l'avevo detto",
+    "ja": "前に言ったでしょ",
+    "ex": "Te l'avevo detto! Il ristorante è già pieno."
+  },
+  {
+    "it": "visto?",
+    "ja": "ほらね？",
+    "ex": "Visto? È arrivato in orario!"
+  },
+  {
+    "it": "come prima",
+    "ja": "さっきと同じように、以前と同じように",
+    "ex": "Facciamo come prima."
+  },
+  {
+    "it": "ce n'è",
+    "ja": "そのうちのものがある（単数）",
+    "ex": "Ce n'è ancora uno."
+  },
+  {
+    "it": "non c'è problema",
+    "ja": "問題ない、大丈夫",
+    "ex": "Non c'è problema, possiamo aspettare."
+  },
+  {
+    "it": "copertura di rete",
+    "ja": "通信のカバー範囲、電波状況",
+    "ex": "La copertura di rete in montagna è scarsa."
+  },
+  {
+    "it": "sentirsi bene",
+    "ja": "体調がいい、気分がいい",
+    "ex": "Oggi mi sento bene."
+  },
+  {
+    "it": "in macchina",
+    "ja": "車で",
+    "ex": "Andiamo in macchina."
+  },
+  {
+    "it": "in treno",
+    "ja": "電車で",
+    "ex": "Vado al lavoro in treno."
+  },
+  {
+    "it": "in autobus",
+    "ja": "バスで",
+    "ex": "Sono arrivato in autobus."
+  },
+  {
+    "it": "in taxi",
+    "ja": "タクシーで",
+    "ex": "Siamo tornati in taxi."
+  },
+  {
+    "it": "stamattina",
+    "ja": "今朝",
+    "ex": "Stamattina mi sono svegliato presto."
+  },
+  {
+    "it": "stasera",
+    "ja": "今晩",
+    "ex": "Ci vediamo stasera."
+  },
+  {
+    "it": "stanotte",
+    "ja": "今夜、昨夜",
+    "ex": "Stanotte ho dormito bene."
+  },
+  {
+    "it": "di nuovo",
+    "ja": "また、再び",
+    "ex": "Il treno è in ritardo di nuovo."
+  },
+  {
+    "it": "una parte di",
+    "ja": "～の一部",
+    "ex": "Una parte dei fondi è destinata ai lavori."
+  },
+  {
+    "it": "norma",
+    "ja": "規範、規則、法令の規定",
+    "ex": "Tutti devono rispettare le norme di sicurezza."
+  },
+  {
+    "it": "regola",
+    "ja": "規則、決まり",
+    "ex": "Rispettiamo le regole del gioco."
   }
 ]
