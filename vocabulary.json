@@ -2063,5 +2063,15 @@
     "it": "regola",
     "ja": "規則、決まり",
     "ex": "Rispettiamo le regole del gioco."
+  },
+  {
+    "it": "contrattempo",
+    "ja": "予定を狂わせる思わぬ出来事、急用（男性名詞）",
+    "ex": "Scusa, ho avuto un contrattempo. Arrivo tra dieci minuti."
+  },
+  {
+    "it": "slittare",
+    "ja": "予定がずれ込む、延期になる（a＋変更後の日時、di＋期間）",
+    "ex": "La riunione è slittata di due giorni, da lunedì a mercoledì."
   }
 ]
