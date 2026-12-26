@@ -2258,5 +2258,40 @@
     "it": "soltanto",
     "ja": "～だけ、～にすぎない",
     "ex": "Ci vogliono soltanto dieci minuti."
+  },
+  {
+    "it": "ritenere",
+    "ja": "〜だと考える、判断する",
+    "ex": "Ritengo che questa sia una buona soluzione."
+  },
+  {
+    "it": "ritirare",
+    "ja": "受け取る、引き取る、撤回する",
+    "ex": "Puoi ritirare il pacco domani mattina."
+  },
+  {
+    "it": "prendere",
+    "ja": "取る、受け取る、手にする",
+    "ex": "Vado a prendere le chiavi."
+  },
+  {
+    "it": "scontrino",
+    "ja": "レジなどで発行されるレシート（男性名詞：lo scontrino）",
+    "ex": "Non dimenticare di conservare lo scontrino."
+  },
+  {
+    "it": "fattura",
+    "ja": "請求書、インボイス（女性名詞）",
+    "ex": "L'azienda ha inviato la fattura via e-mail."
+  },
+  {
+    "it": "tornare",
+    "ja": "戻る、帰る",
+    "ex": "Torno a casa prima di cena."
+  },
+  {
+    "it": "ritornare",
+    "ja": "再び戻る、帰る",
+    "ex": "Spero di ritornare presto in quella città."
   }
 ]
