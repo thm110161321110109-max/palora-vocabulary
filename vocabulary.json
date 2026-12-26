@@ -2163,5 +2163,100 @@
     "it": "dettagliato",
     "ja": "詳細な、細かく説明した",
     "ex": "La relazione è molto dettagliata."
+  },
+  {
+    "it": "ricevuta",
+    "ja": "領収書、受領証（女性名詞）",
+    "ex": "Conserva la ricevuta fino alla fine del mese."
+  },
+  {
+    "it": "margine",
+    "ja": "余裕、余地、余白（男性名詞）",
+    "ex": "Abbiamo ancora un margine di miglioramento."
+  },
+  {
+    "it": "scomodo",
+    "ja": "不便な、座り心地・居心地の悪い",
+    "ex": "Questo sedile è davvero scomodo."
+  },
+  {
+    "it": "reperire",
+    "ja": "探し出して入手する、調達する",
+    "ex": "Dobbiamo reperire tutte le informazioni necessarie."
+  },
+  {
+    "it": "peraltro",
+    "ja": "その上、なお、もっとも（補足を加える）",
+    "ex": "Il progetto è utile e, peraltro, poco costoso."
+  },
+  {
+    "it": "come mai?",
+    "ja": "どうして？、どういうわけで？（意外さを含む質問）",
+    "ex": "Come mai non sei venuto ieri?"
+  },
+  {
+    "it": "non ne vale la pena",
+    "ja": "そこまでする価値はないよ（valere la pena di ～：～する価値がある）",
+    "ex": "Dovremmo fare due ore di fila. Non ne vale la pena."
+  },
+  {
+    "it": "così ... che",
+    "ja": "あまりに～なので…、…するほど～だ",
+    "ex": "La strada è così stretta che non passano due auto."
+  },
+  {
+    "it": "sempre",
+    "ja": "常に、いつでも",
+    "ex": "Puoi sempre contare su di me."
+  },
+  {
+    "it": "quando vuoi",
+    "ja": "好きなときにいつでも",
+    "ex": "Puoi venire quando vuoi."
+  },
+  {
+    "it": "in qualsiasi momento",
+    "ja": "どんなときでも、いつでも",
+    "ex": "Puoi chiedere assistenza in qualsiasi momento."
+  },
+  {
+    "it": "cancellare la prenotazione",
+    "ja": "予約をキャンセルする",
+    "ex": "Ho dovuto cancellare la prenotazione."
+  },
+  {
+    "it": "il cellulare non prende",
+    "ja": "携帯の電波が入らない（会話）",
+    "ex": "In questa galleria il cellulare non prende."
+  },
+  {
+    "it": "provvisoriamente",
+    "ja": "暫定的に、一時的に",
+    "ex": "L'ufficio è stato trasferito provvisoriamente."
+  },
+  {
+    "it": "risolvere",
+    "ja": "解決する",
+    "ex": "Cerchiamo di risolvere il problema insieme."
+  },
+  {
+    "it": "riuscire a",
+    "ja": "～することができる、何とか～する",
+    "ex": "Sono riuscito a trovare un posto libero."
+  },
+  {
+    "it": "potere",
+    "ja": "～できる、～してよい（可能性・能力・許可）",
+    "ex": "Oggi non posso uscire."
+  },
+  {
+    "it": "solo",
+    "ja": "～だけ、～にすぎない（副詞）",
+    "ex": "È solo una domanda."
+  },
+  {
+    "it": "soltanto",
+    "ja": "～だけ、～にすぎない",
+    "ex": "Ci vogliono soltanto dieci minuti."
   }
 ]
