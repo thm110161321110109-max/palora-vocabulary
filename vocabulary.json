@@ -2373,5 +2373,485 @@
     "it": "polemica",
     "ja": "論争、批判を伴う議論（女性名詞、複数 le polemiche）。suscitare polemiche で「物議を醸す」",
     "ex": "La chiusura della strada ha suscitato molte polemiche."
+  },
+  {
+    "it": "adempiere a",
+    "ja": "（義務など）を履行する、果たす",
+    "ex": "Ogni parte deve adempiere agli obblighi previsti dal contratto."
+  },
+  {
+    "it": "controparte",
+    "ja": "相手方、交渉相手（女性名詞）",
+    "ex": "La controparte ha accettato la proposta."
+  },
+  {
+    "it": "richiesta",
+    "ja": "要求、依頼、申請（女性名詞）",
+    "ex": "Abbiamo ricevuto una richiesta di informazioni."
+  },
+  {
+    "it": "risposta",
+    "ja": "回答、返事（女性名詞）",
+    "ex": "Attendo una risposta entro venerdì."
+  },
+  {
+    "it": "a poco a poco",
+    "ja": "徐々に、だんだんと",
+    "ex": "A poco a poco la situazione è migliorata."
+  },
+  {
+    "it": "un po' di",
+    "ja": "少しの、いくらかの",
+    "ex": "Vorrei un po' di pane."
+  },
+  {
+    "it": "un po' alla volta",
+    "ja": "少しずつ、一度に少しずつ",
+    "ex": "Metto da parte i soldi un po' alla volta."
+  },
+  {
+    "it": "contraddizione",
+    "ja": "矛盾（女性名詞）",
+    "ex": "C'è una contraddizione tra queste due affermazioni."
+  },
+  {
+    "it": "valore stimato",
+    "ja": "評価額、推定価値",
+    "ex": "Il valore stimato del quadro è di mille euro."
+  },
+  {
+    "it": "valore di mercato",
+    "ja": "市場価値",
+    "ex": "Il valore di mercato di un bene può variare."
+  },
+  {
+    "it": "sollecitare",
+    "ja": "催促する、督促する",
+    "ex": "Dobbiamo sollecitare una risposta."
+  },
+  {
+    "it": "ricevere",
+    "ja": "受け取る、届いたものを受領する",
+    "ex": "Ho ricevuto la conferma della prenotazione."
+  },
+  {
+    "it": "ufficio comunale",
+    "ja": "市役所の窓口・部署（男性名詞）",
+    "ex": "Puoi chiedere informazioni all'ufficio comunale."
+  },
+  {
+    "it": "municipio",
+    "ja": "市役所、市庁舎（男性名詞）",
+    "ex": "Il municipio si trova nella piazza principale."
+  },
+  {
+    "it": "prezzo",
+    "ja": "価格、値段（男性名詞）",
+    "ex": "Il prezzo del biglietto è aumentato."
+  },
+  {
+    "it": "tariffa",
+    "ja": "料金、運賃（女性名詞）",
+    "ex": "La tariffa del taxi comprende il bagaglio."
+  },
+  {
+    "it": "costo",
+    "ja": "費用、コスト（男性名詞）",
+    "ex": "Il costo della riparazione è ragionevole."
+  },
+  {
+    "it": "discutere",
+    "ja": "議論する、話し合う",
+    "ex": "Vorrei discutere la proposta con calma."
+  },
+  {
+    "it": "discussione",
+    "ja": "議論、話し合い（女性名詞）",
+    "ex": "La discussione si è conclusa con un accordo."
+  },
+  {
+    "it": "suscitare polemiche",
+    "ja": "物議を醸す、論争を引き起こす",
+    "ex": "La nuova decisione ha suscitato polemiche."
+  },
+  {
+    "it": "facoltà",
+    "ja": "学部、能力、権限（女性名詞）",
+    "ex": "Ogni cliente ha la facoltà di annullare l'ordine."
+  },
+  {
+    "it": "fabbrica",
+    "ja": "工場（女性名詞）",
+    "ex": "La fabbrica produce componenti elettronici."
+  },
+  {
+    "it": "stabilimento",
+    "ja": "工場、生産施設（男性名詞）",
+    "ex": "Lo stabilimento rimarrà chiuso per manutenzione."
+  },
+  {
+    "it": "vigente",
+    "ja": "現行の、現在効力を有する",
+    "ex": "Il servizio rispetta le disposizioni vigenti."
+  },
+  {
+    "it": "normativa",
+    "ja": "法令、規則の体系（女性名詞）",
+    "ex": "La nuova normativa entrerà in vigore a gennaio."
+  },
+  {
+    "it": "amministrazione",
+    "ja": "行政、管理、行政機関（女性名詞）",
+    "ex": "L'amministrazione ha pubblicato un avviso."
+  },
+  {
+    "it": "autorizzazione",
+    "ja": "許可、認可（女性名詞）",
+    "ex": "Per accedere serve un'autorizzazione."
+  },
+  {
+    "it": "domanda di rinnovo",
+    "ja": "更新申請書、更新の申請",
+    "ex": "La domanda di rinnovo va presentata in anticipo."
+  },
+  {
+    "it": "una gran parte di",
+    "ja": "～のかなりの部分",
+    "ex": "Una gran parte dei fondi è già disponibile."
+  },
+  {
+    "it": "la maggior parte di",
+    "ja": "～の大部分",
+    "ex": "La maggior parte degli studenti è arrivata."
+  },
+  {
+    "it": "regionale",
+    "ja": "州・地方の、地域の",
+    "ex": "Prendiamo un treno regionale."
+  },
+  {
+    "it": "locale",
+    "ja": "地元の、その地域の",
+    "ex": "Il mercato offre prodotti locali."
+  },
+  {
+    "it": "impianto di riscaldamento",
+    "ja": "暖房設備",
+    "ex": "L'impianto di riscaldamento richiede manutenzione."
+  },
+  {
+    "it": "scambiare",
+    "ja": "互いに交換する、取り違える",
+    "ex": "I due colleghi si sono scambiati i numeri di telefono."
+  },
+  {
+    "it": "ripetere",
+    "ja": "繰り返す、もう一度言う",
+    "ex": "Può ripetere l'ultima frase?"
+  },
+  {
+    "it": "reputare",
+    "ja": "～とみなす、評価する",
+    "ex": "Reputo opportuno rinviare la decisione."
+  },
+  {
+    "it": "più volte",
+    "ja": "何度も、複数回",
+    "ex": "Ho letto il documento più volte."
+  },
+  {
+    "it": "cercare di",
+    "ja": "～しようとする",
+    "ex": "Cerco di essere puntuale."
+  },
+  {
+    "it": "contattare",
+    "ja": "連絡を取る",
+    "ex": "Può contattare il servizio clienti."
+  },
+  {
+    "it": "impiegato",
+    "ja": "事務員、職員（男性名詞）",
+    "ex": "L'impiegato ha controllato la pratica."
+  },
+  {
+    "it": "referente",
+    "ja": "担当者、連絡窓口となる人（男性・女性名詞）",
+    "ex": "Chi è il referente del progetto?"
+  },
+  {
+    "it": "responsabile",
+    "ja": "責任者、担当責任者（男性・女性名詞）",
+    "ex": "Vorrei parlare con la responsabile del servizio."
+  },
+  {
+    "it": "incaricato",
+    "ja": "担当者、任務を任された人",
+    "ex": "L'incaricata arriverà nel pomeriggio."
+  },
+  {
+    "it": "pratica",
+    "ja": "案件、手続き、申請案件（女性名詞）",
+    "ex": "La pratica è ancora in corso."
+  },
+  {
+    "it": "questione",
+    "ja": "件、問題、論点（女性名詞）",
+    "ex": "La questione richiede un chiarimento."
+  },
+  {
+    "it": "argomento",
+    "ja": "話題、テーマ（男性名詞）",
+    "ex": "Abbiamo affrontato un argomento interessante."
+  },
+  {
+    "it": "occuparsi di",
+    "ja": "～を担当する、～の世話をする",
+    "ex": "Chi si occupa delle prenotazioni?"
+  },
+  {
+    "it": "me ne occupo io",
+    "ja": "その件は私が対応する、私に任せて",
+    "ex": "Non serve chiamare il tecnico, me ne occupo io."
+  },
+  {
+    "it": "incarico",
+    "ja": "任務、職務、依頼（男性名詞）",
+    "ex": "Ha ricevuto un nuovo incarico."
+  },
+  {
+    "it": "come posso aiutarla?",
+    "ja": "どのようなご用件でしょうか（敬称）",
+    "ex": "Buongiorno, come posso aiutarla?"
+  },
+  {
+    "it": "come posso esserle utile?",
+    "ja": "何かお役に立てることはございますか（敬称）",
+    "ex": "Buonasera, come posso esserle utile?"
+  },
+  {
+    "it": "mi dica pure",
+    "ja": "どうぞ、お話しください（敬称）",
+    "ex": "Certo, mi dica pure."
+  },
+  {
+    "it": "se per Lei va bene",
+    "ja": "もしよろしければ（敬称）",
+    "ex": "Se per Lei va bene, possiamo sentirci domani."
+  },
+  {
+    "it": "non si preoccupi",
+    "ja": "ご心配なく（敬称）",
+    "ex": "Non si preoccupi, abbiamo già risolto il problema."
+  },
+  {
+    "it": "richiamare",
+    "ja": "折り返し電話する、再び呼ぶ",
+    "ex": "La richiamo non appena avrò novità."
+  },
+  {
+    "it": "contrattare",
+    "ja": "交渉する、値段を交渉する",
+    "ex": "Hanno contrattato il prezzo prima dell'acquisto."
+  },
+  {
+    "it": "rientrare",
+    "ja": "自宅や職場など、本来の場所に戻る",
+    "ex": "Rientro in ufficio dopo pranzo."
+  },
+  {
+    "it": "fare slittare",
+    "ja": "延期させる、予定を後ろにずらす",
+    "ex": "Il guasto ha fatto slittare la partenza."
+  },
+  {
+    "it": "promettere a qualcuno di",
+    "ja": "誰かに～することを約束する",
+    "ex": "Ho promesso a Maria di aiutarla."
+  },
+  {
+    "it": "reception",
+    "ja": "受付、ホテルなどのフロント（女性名詞）",
+    "ex": "Lasci le chiavi alla reception."
+  },
+  {
+    "it": "receptionist",
+    "ja": "受付係（男女共通名詞）",
+    "ex": "La receptionist ha confermato la prenotazione."
+  },
+  {
+    "it": "addetto",
+    "ja": "担当者、係員",
+    "ex": "Chieda informazioni a un addetto."
+  },
+  {
+    "it": "addetto all'accoglienza",
+    "ja": "受付・案内担当者",
+    "ex": "L'addetto all'accoglienza accompagna i visitatori."
+  },
+  {
+    "it": "addetto al ricevimento",
+    "ja": "ホテルなどの受付担当者",
+    "ex": "L'addetto al ricevimento è disponibile tutta la notte."
+  },
+  {
+    "it": "impiegato allo sportello",
+    "ja": "役所・銀行などの窓口職員",
+    "ex": "L'impiegato allo sportello mi ha indicato il modulo."
+  },
+  {
+    "it": "navigazione",
+    "ja": "ナビゲーション、航行（女性名詞）",
+    "ex": "La navigazione è difficile con il mare mosso."
+  },
+  {
+    "it": "navigatore",
+    "ja": "カーナビ、航海者（男性名詞）",
+    "ex": "Accendi il navigatore prima di partire."
+  },
+  {
+    "it": "fare passare per",
+    "ja": "～を経由させる、～を通らせる",
+    "ex": "Il percorso ci fa passare per un piccolo paese."
+  },
+  {
+    "it": "in periferia",
+    "ja": "郊外に、郊外で",
+    "ex": "Abito in periferia."
+  },
+  {
+    "it": "perché cavolo",
+    "ja": "一体なぜ、なんでだよ（口語）",
+    "ex": "Perché cavolo non funziona questa app?"
+  },
+  {
+    "it": "stradina",
+    "ja": "小道、細い道（女性名詞）",
+    "ex": "Una stradina conduce alla chiesa."
+  },
+  {
+    "it": "prezzo reale",
+    "ja": "実質価格（物価変動を考慮した価格）",
+    "ex": "Il prezzo reale del prodotto è diminuito."
+  },
+  {
+    "it": "prezzo nominale",
+    "ja": "名目価格（物価変動を調整しない価格）",
+    "ex": "Il prezzo nominale è rimasto invariato."
+  },
+  {
+    "it": "trimestre",
+    "ja": "四半期、3か月間（男性名詞）",
+    "ex": "Le vendite sono aumentate nell'ultimo trimestre."
+  },
+  {
+    "it": "consecutivo",
+    "ja": "連続した",
+    "ex": "Ha piovuto per tre giorni consecutivi."
+  },
+  {
+    "it": "record",
+    "ja": "記録、最高・最長などの記録（男性名詞）",
+    "ex": "L'atleta ha stabilito un nuovo record."
+  },
+  {
+    "it": "guardare a",
+    "ja": "～に目を向ける、～に着目する",
+    "ex": "Guardando ai dati, il progetto sembra fattibile."
+  },
+  {
+    "it": "aumentare di",
+    "ja": "～だけ上昇・増加する（変化量）",
+    "ex": "La produzione è aumentata del cinque per cento."
+  },
+  {
+    "it": "diminuire di",
+    "ja": "～だけ減少する（変化量）",
+    "ex": "Il consumo è diminuito di dieci litri."
+  },
+  {
+    "it": "contro",
+    "ja": "～に対して、～に反対して（数値比較にも）",
+    "ex": "Il tasso è del quattro per cento, contro il tre di ieri."
+  },
+  {
+    "it": "mercato immobiliare",
+    "ja": "不動産市場",
+    "ex": "Il mercato immobiliare è in ripresa."
+  },
+  {
+    "it": "mondiale",
+    "ja": "世界的な、世界の",
+    "ex": "La domanda mondiale è in aumento."
+  },
+  {
+    "it": "registrare",
+    "ja": "記録する、登録する",
+    "ex": "L'azienda ha registrato un aumento delle vendite."
+  },
+  {
+    "it": "calo",
+    "ja": "下落、減少（男性名詞）",
+    "ex": "Si prevede un calo delle temperature."
+  },
+  {
+    "it": "abitazione",
+    "ja": "住宅、住居（女性名詞）",
+    "ex": "L'abitazione è vicina alla stazione."
+  },
+  {
+    "it": "in termini reali",
+    "ja": "実質ベースで",
+    "ex": "Il salario è diminuito in termini reali."
+  },
+  {
+    "it": "in termini nominali",
+    "ja": "名目ベースで",
+    "ex": "La spesa è aumentata in termini nominali."
+  },
+  {
+    "it": "in termini di",
+    "ja": "～の観点から、～の面で",
+    "ex": "In termini di costi, questa soluzione è migliore."
+  },
+  {
+    "it": "persino",
+    "ja": "～でさえも",
+    "ex": "Persino il direttore ha partecipato alla riunione."
+  },
+  {
+    "it": "perfino",
+    "ja": "～でさえも、までも",
+    "ex": "Ha lavorato perfino di domenica."
+  },
+  {
+    "it": "emergere",
+    "ja": "浮上する、明らかになる",
+    "ex": "Dall'indagine sono emersi nuovi elementi."
+  },
+  {
+    "it": "profondo",
+    "ja": "深い、大きな、根本的な",
+    "ex": "Ci sono profonde differenze tra i due sistemi."
+  },
+  {
+    "it": "differenza",
+    "ja": "違い、差異（女性名詞）",
+    "ex": "Qual è la differenza tra questi due modelli?"
+  },
+  {
+    "it": "avere un impatto su",
+    "ja": "～に影響を与える",
+    "ex": "Il traffico ha un impatto sulla qualità dell'aria."
+  },
+  {
+    "it": "in corso",
+    "ja": "進行中の、実施中の",
+    "ex": "I lavori sono ancora in corso."
+  },
+  {
+    "it": "potere d'acquisto",
+    "ja": "購買力",
+    "ex": "L'inflazione riduce il potere d'acquisto."
   }
 ]
