@@ -2853,5 +2853,30 @@
     "it": "potere d'acquisto",
     "ja": "購買力",
     "ex": "L'inflazione riduce il potere d'acquisto."
+  },
+  {
+    "it": "promuovere",
+    "ja": "昇進させる、促進する（過去分詞 promosso）",
+    "ex": "L'azienda ha promosso una dipendente."
+  },
+  {
+    "it": "permettere",
+    "ja": "許可する、可能にする（過去分詞 permesso）",
+    "ex": "Il regolamento non permette di entrare senza un badge."
+  },
+  {
+    "it": "promettere che",
+    "ja": "～すると約束する（後続節の主語が異なる場合など。過去から見た未来は条件法過去）",
+    "ex": "Mi ha promesso che il pacco sarebbe arrivato entro lunedì."
+  },
+  {
+    "it": "a casa",
+    "ja": "家に、自宅で、自宅に",
+    "ex": "Ho ricevuto il pacco a casa."
+  },
+  {
+    "it": "una copia della planimetria",
+    "ja": "平面図のコピー",
+    "ex": "Le invierò una copia della planimetria domani."
   }
 ]
