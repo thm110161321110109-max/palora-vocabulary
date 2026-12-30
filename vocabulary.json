@@ -2958,5 +2958,620 @@
     "it": "adottare un provvedimento",
     "ja": "措置を講じる、処分を行う",
     "ex": "Il Comune ha adottato un provvedimento per ridurre il traffico."
+  },
+  {
+    "it": "approssimativamente",
+    "ja": "おおよそ、概算で",
+    "ex": "Il viaggio dura approssimativamente due ore."
+  },
+  {
+    "it": "espletare",
+    "ja": "手続き・業務を済ませる、遂行する",
+    "ex": "Dobbiamo espletare le formalità entro lunedì."
+  },
+  {
+    "it": "fai pure",
+    "ja": "どうぞ、遠慮なくやって",
+    "ex": "Se vuoi sederti, fai pure."
+  },
+  {
+    "it": "rincaro",
+    "ja": "値上げ、価格上昇",
+    "ex": "Il rincaro del pane ha sorpreso molti clienti."
+  },
+  {
+    "it": "in via definitiva",
+    "ja": "最終的に、正式に",
+    "ex": "Il progetto è stato approvato in via definitiva."
+  },
+  {
+    "it": "astensione",
+    "ja": "棄権（女性名詞）",
+    "ex": "La proposta è passata con due astensioni."
+  },
+  {
+    "it": "iter parlamentare",
+    "ja": "議会での審議・立法手続",
+    "ex": "L'iter parlamentare della riforma è ancora in corso."
+  },
+  {
+    "it": "cedere le quote",
+    "ja": "持分・株式を譲渡する",
+    "ex": "I soci hanno deciso di cedere le quote."
+  },
+  {
+    "it": "commercio al dettaglio",
+    "ja": "小売業",
+    "ex": "Il commercio al dettaglio attraversa un periodo difficile."
+  },
+  {
+    "it": "dare il via libera a",
+    "ja": "～を承認する、許可する",
+    "ex": "L'assemblea ha dato il via libera al progetto."
+  },
+  {
+    "it": "ripristinare",
+    "ja": "復旧する、元の状態に戻す",
+    "ex": "I tecnici hanno ripristinato il servizio."
+  },
+  {
+    "it": "cominciare da",
+    "ja": "～から始める",
+    "ex": "Cominciamo dalle domande più semplici."
+  },
+  {
+    "it": "costo della vita",
+    "ja": "生活費、生計費",
+    "ex": "Il costo della vita varia da città a città."
+  },
+  {
+    "it": "rimanere",
+    "ja": "残る、～のままである",
+    "ex": "La porta è rimasta aperta."
+  },
+  {
+    "it": "principale",
+    "ja": "主要な、主な",
+    "ex": "Qual è la causa principale del ritardo?"
+  },
+  {
+    "it": "preoccupazione",
+    "ja": "心配、懸念",
+    "ex": "La salute dei bambini è una preoccupazione comune."
+  },
+  {
+    "it": "secondo",
+    "ja": "～によると、～に従って",
+    "ex": "Secondo il rapporto, la situazione è migliorata."
+  },
+  {
+    "it": "indagine",
+    "ja": "調査、捜査（女性名詞）",
+    "ex": "È stata avviata un'indagine sulle condizioni del ponte."
+  },
+  {
+    "it": "pubblicare",
+    "ja": "公表する、出版する",
+    "ex": "Il Comune pubblicherà i risultati domani."
+  },
+  {
+    "it": "società",
+    "ja": "会社、社会",
+    "ex": "La società ha aperto una nuova sede."
+  },
+  {
+    "it": "prevedere",
+    "ja": "予想する、見込む、予定する",
+    "ex": "Gli esperti prevedono un calo della domanda."
+  },
+  {
+    "it": "aumento",
+    "ja": "増加、上昇",
+    "ex": "Si registra un aumento delle temperature."
+  },
+  {
+    "it": "alimentare",
+    "ja": "食品の、食料の",
+    "ex": "Il settore alimentare impiega molti lavoratori."
+  },
+  {
+    "it": "bevanda",
+    "ja": "飲み物、飲料",
+    "ex": "Vorrei una bevanda fresca."
+  },
+  {
+    "it": "quasi",
+    "ja": "ほぼ、～近く",
+    "ex": "Ho aspettato quasi un'ora."
+  },
+  {
+    "it": "interessato",
+    "ja": "関係する、対象となる、関心のある",
+    "ex": "I residenti interessati riceveranno una comunicazione."
+  },
+  {
+    "it": "surgelato",
+    "ja": "冷凍された、冷凍食品",
+    "ex": "Nel negozio vendono anche verdure surgelate."
+  },
+  {
+    "it": "condimento",
+    "ja": "調味料、味付け",
+    "ex": "L'olio d'oliva è un ottimo condimento."
+  },
+  {
+    "it": "a base di",
+    "ja": "～を主原料とした、～をベースとした",
+    "ex": "È un dolce a base di mandorle."
+  },
+  {
+    "it": "riso",
+    "ja": "米、ご飯",
+    "ex": "Ho preparato del riso con le verdure."
+  },
+  {
+    "it": "tra l'altro",
+    "ja": "ちなみに、他にも、何よりも",
+    "ex": "Il locale è economico e, tra l'altro, è vicino alla stazione."
+  },
+  {
+    "it": "materia prima",
+    "ja": "原材料",
+    "ex": "Il prezzo delle materie prime è aumentato."
+  },
+  {
+    "it": "importato",
+    "ja": "輸入された",
+    "ex": "Il negozio vende formaggi importati."
+  },
+  {
+    "it": "trasporto",
+    "ja": "輸送、運送",
+    "ex": "Il costo del trasporto dipende dalla distanza."
+  },
+  {
+    "it": "personale",
+    "ja": "人員、従業員全体（集合名詞）",
+    "ex": "Manca personale negli uffici."
+  },
+  {
+    "it": "costi del personale",
+    "ja": "人件費",
+    "ex": "L'azienda ha ridotto i costi del personale."
+  },
+  {
+    "it": "nel corso di",
+    "ja": "～の間に、～を通じて",
+    "ex": "Nel corso della riunione sono emersi alcuni dubbi."
+  },
+  {
+    "it": "oltre",
+    "ja": "～を超えて、さらに",
+    "ex": "Il lavoro ha richiesto oltre tre mesi."
+  },
+  {
+    "it": "diminuzione",
+    "ja": "減少、低下",
+    "ex": "Si osserva una diminuzione del traffico."
+  },
+  {
+    "it": "ribasso",
+    "ja": "価格の下落、値下げ",
+    "ex": "Il negozio propone un ribasso dei prezzi."
+  },
+  {
+    "it": "pesare su",
+    "ja": "～の負担となる、重くのしかかる",
+    "ex": "L'aumento degli affitti pesa sulle famiglie."
+  },
+  {
+    "it": "passare a",
+    "ja": "～へ移る、次の段階に進む",
+    "ex": "Passiamo alla prossima domanda."
+  },
+  {
+    "it": "Senato",
+    "ja": "上院",
+    "ex": "Il Senato ha esaminato la proposta."
+  },
+  {
+    "it": "legge",
+    "ja": "法律",
+    "ex": "La legge tutela i consumatori."
+  },
+  {
+    "it": "bilancio",
+    "ja": "予算、決算、収支",
+    "ex": "Il bilancio dell'associazione è in equilibrio."
+  },
+  {
+    "it": "legge di bilancio",
+    "ja": "予算法",
+    "ex": "Il Parlamento discute la legge di bilancio."
+  },
+  {
+    "it": "presentare",
+    "ja": "提出する、紹介する",
+    "ex": "Vorrei presentare una richiesta."
+  },
+  {
+    "it": "esaminare",
+    "ja": "審査する、検討する",
+    "ex": "La commissione esaminerà i documenti."
+  },
+  {
+    "it": "modificare",
+    "ja": "修正する、変更する",
+    "ex": "È necessario modificare il progetto."
+  },
+  {
+    "it": "abrogare",
+    "ja": "法令などを廃止する",
+    "ex": "La nuova legge abroga quella precedente."
+  },
+  {
+    "it": "in via provvisoria",
+    "ja": "暫定的に",
+    "ex": "L'accesso è consentito in via provvisoria."
+  },
+  {
+    "it": "in via temporanea",
+    "ja": "一時的に",
+    "ex": "Il servizio è stato trasferito in via temporanea."
+  },
+  {
+    "it": "in via eccezionale",
+    "ja": "例外的に",
+    "ex": "In via eccezionale, il museo resterà aperto."
+  },
+  {
+    "it": "in via sperimentale",
+    "ja": "試験的に",
+    "ex": "La misura è stata introdotta in via sperimentale."
+  },
+  {
+    "it": "in via preliminare",
+    "ja": "予備的に、事前に",
+    "ex": "Il piano è stato discusso in via preliminare."
+  },
+  {
+    "it": "testo",
+    "ja": "文章、本文、法案の文面",
+    "ex": "Abbiamo letto il testo del contratto."
+  },
+  {
+    "it": "Camera dei deputati",
+    "ja": "下院",
+    "ex": "La Camera dei deputati ha discusso la proposta."
+  },
+  {
+    "it": "deputato",
+    "ja": "下院議員",
+    "ex": "I deputati hanno partecipato alla seduta."
+  },
+  {
+    "it": "voto",
+    "ja": "票、投票、点数",
+    "ex": "Il voto si terrà domani."
+  },
+  {
+    "it": "favorevole a",
+    "ja": "～に賛成の、好意的な",
+    "ex": "Sono favorevole alla proposta."
+  },
+  {
+    "it": "contrario a",
+    "ja": "～に反対の",
+    "ex": "Molti cittadini sono contrari alla modifica."
+  },
+  {
+    "it": "astenersi",
+    "ja": "棄権する、～を控える（da）",
+    "ex": "Alcuni soci si sono astenuti dal voto."
+  },
+  {
+    "it": "in precedenza",
+    "ja": "それ以前に、それに先立って",
+    "ex": "Il documento era stato inviato in precedenza."
+  },
+  {
+    "it": "governo",
+    "ja": "政府、政権",
+    "ex": "Il governo ha annunciato nuove misure."
+  },
+  {
+    "it": "fiducia",
+    "ja": "信頼、信任",
+    "ex": "Ho fiducia nei miei colleghi."
+  },
+  {
+    "it": "articolo",
+    "ja": "記事、条文、条項",
+    "ex": "L'articolo tre stabilisce i requisiti."
+  },
+  {
+    "it": "ottenere la fiducia",
+    "ja": "信任を得る",
+    "ex": "Il nuovo governo deve ottenere la fiducia del Parlamento."
+  },
+  {
+    "it": "avere fiducia in",
+    "ja": "～を信頼する",
+    "ex": "Ho fiducia in questa squadra."
+  },
+  {
+    "it": "regolamento",
+    "ja": "規則、規約",
+    "ex": "Il regolamento deve essere rispettato da tutti."
+  },
+  {
+    "it": "comma",
+    "ja": "法令等の項（男性名詞）",
+    "ex": "Il secondo comma indica le eccezioni."
+  },
+  {
+    "it": "lettera",
+    "ja": "文字、手紙、条文中の号の区分",
+    "ex": "La lettera b dell'articolo contiene un'eccezione."
+  },
+  {
+    "it": "ai sensi di",
+    "ja": "～の規定に基づき",
+    "ex": "Il documento è richiesto ai sensi del regolamento."
+  },
+  {
+    "it": "concludersi",
+    "ja": "終了する、完了する",
+    "ex": "La riunione si è conclusa alle cinque."
+  },
+  {
+    "it": "così",
+    "ja": "このように、そうして",
+    "ex": "Abbiamo risolto il problema così."
+  },
+  {
+    "it": "iter",
+    "ja": "一連の手続き、過程（男性名詞）",
+    "ex": "L'iter amministrativo richiederà alcuni mesi."
+  },
+  {
+    "it": "parlamentare",
+    "ja": "議会の、議員",
+    "ex": "Il dibattito parlamentare prosegue."
+  },
+  {
+    "it": "manovra",
+    "ja": "操作、政策、財政措置、予算案",
+    "ex": "La manovra prevede interventi a favore delle famiglie."
+  },
+  {
+    "it": "stabilire",
+    "ja": "定める、決定する",
+    "ex": "Il contratto stabilisce i termini di consegna."
+  },
+  {
+    "it": "entrata",
+    "ja": "収入、歳入、入口",
+    "ex": "Le entrate del Comune sono aumentate."
+  },
+  {
+    "it": "spesa",
+    "ja": "支出、費用、買い物",
+    "ex": "Le spese mensili sono diminuite."
+  },
+  {
+    "it": "Stato",
+    "ja": "国家、国",
+    "ex": "Lo Stato finanzia il progetto."
+  },
+  {
+    "it": "tema",
+    "ja": "テーマ、議題（男性名詞）",
+    "ex": "Il tema della riunione è la sicurezza."
+  },
+  {
+    "it": "trattare",
+    "ja": "取り扱う、論じる、交渉する",
+    "ex": "Il rapporto tratta la questione ambientale."
+  },
+  {
+    "it": "figurare tra",
+    "ja": "～の中に含まれる、名を連ねる",
+    "ex": "La planimetria figura tra i documenti richiesti."
+  },
+  {
+    "it": "imposta",
+    "ja": "税、租税",
+    "ex": "L'imposta deve essere versata entro giugno."
+  },
+  {
+    "it": "intervento",
+    "ja": "介入、措置、対策、工事",
+    "ex": "Sono necessari interventi di manutenzione."
+  },
+  {
+    "it": "a favore di",
+    "ja": "～を支持して、～のために",
+    "ex": "Sono previste misure a favore delle piccole imprese."
+  },
+  {
+    "it": "infine",
+    "ja": "順序として最後に",
+    "ex": "Infine, spegni il forno."
+  },
+  {
+    "it": "finalmente",
+    "ja": "ようやく、ついに",
+    "ex": "Finalmente è arrivato il pacco."
+  },
+  {
+    "it": "re",
+    "ja": "国王（男性名詞）",
+    "ex": "Il re ha incontrato i rappresentanti."
+  },
+  {
+    "it": "sesto",
+    "ja": "6番目の、第6",
+    "ex": "Abita al sesto piano."
+  },
+  {
+    "it": "indicare",
+    "ja": "指し示す、指名する",
+    "ex": "Può indicarmi la strada più breve?"
+  },
+  {
+    "it": "indicare A come B",
+    "ja": "AをBとして示す、指名する",
+    "ex": "Il rapporto indica il traffico come causa principale."
+  },
+  {
+    "it": "leader",
+    "ja": "指導者、党首",
+    "ex": "Il leader del gruppo ha presentato il piano."
+  },
+  {
+    "it": "partito",
+    "ja": "政党",
+    "ex": "Il partito ha proposto una riforma."
+  },
+  {
+    "it": "popolare",
+    "ja": "大衆の、国民の、人気のある",
+    "ex": "È una festa molto popolare."
+  },
+  {
+    "it": "candidato a",
+    "ja": "～の候補者",
+    "ex": "È candidato alla carica di sindaco."
+  },
+  {
+    "it": "presidenza",
+    "ja": "議長職、首相職、大統領職など",
+    "ex": "La presidenza della commissione dura due anni."
+  },
+  {
+    "it": "accettare",
+    "ja": "承諾する、受け入れる",
+    "ex": "Ha accettato la nostra proposta."
+  },
+  {
+    "it": "incaricare",
+    "ja": "委任する、人に任せる（di＋不定詞）",
+    "ex": "Il direttore ha incaricato un tecnico di controllare l'impianto."
+  },
+  {
+    "it": "incaricarsi di",
+    "ja": "～を引き受ける",
+    "ex": "Mi incarico di organizzare la riunione."
+  },
+  {
+    "it": "rifiutare",
+    "ja": "断る、拒否する",
+    "ex": "Ha rifiutato l'offerta."
+  },
+  {
+    "it": "dibattito",
+    "ja": "討論、公的な議論、審議",
+    "ex": "Il dibattito sulla riforma è ancora in corso."
+  },
+  {
+    "it": "investitura",
+    "ja": "任命、就任、権限の授与",
+    "ex": "Il dibattito di investitura si terrà a gennaio."
+  },
+  {
+    "it": "essere previsto per",
+    "ja": "～に予定されている",
+    "ex": "La consegna è prevista per venerdì."
+  },
+  {
+    "it": "intanto",
+    "ja": "その間に、とりあえず、一方で",
+    "ex": "Aspetta qui, intanto preparo il caffè."
+  },
+  {
+    "it": "proseguire",
+    "ja": "続く、続ける",
+    "ex": "Le consultazioni proseguono."
+  },
+  {
+    "it": "trattativa",
+    "ja": "交渉、協議",
+    "ex": "La trattativa si è conclusa ieri."
+  },
+  {
+    "it": "trovare un accordo",
+    "ja": "折り合いをつける、合意に達する",
+    "ex": "Le parti sperano di trovare un accordo."
+  },
+  {
+    "it": "stabilità",
+    "ja": "安定、安定性",
+    "ex": "La misura mira a garantire la stabilità economica."
+  },
+  {
+    "it": "futuro",
+    "ja": "将来の、次期の、未来",
+    "ex": "Pensiamo al futuro progetto."
+  },
+  {
+    "it": "avviare le trattative",
+    "ja": "交渉を開始する",
+    "ex": "Le due parti intendono avviare le trattative."
+  },
+  {
+    "it": "condurre le trattative",
+    "ja": "交渉を行う",
+    "ex": "Il mediatore conduce le trattative."
+  },
+  {
+    "it": "proseguire le trattative",
+    "ja": "交渉を継続する",
+    "ex": "Le parti hanno deciso di proseguire le trattative."
+  },
+  {
+    "it": "interrompere le trattative",
+    "ja": "交渉を中断する",
+    "ex": "Il disaccordo ha portato a interrompere le trattative."
+  },
+  {
+    "it": "riprendere le trattative",
+    "ja": "交渉を再開する",
+    "ex": "Le parti riprenderanno le trattative lunedì."
+  },
+  {
+    "it": "concludere le trattative",
+    "ja": "交渉を終える",
+    "ex": "Speriamo di concludere le trattative entro il mese."
+  },
+  {
+    "it": "essere in trattativa con",
+    "ja": "～と交渉中である",
+    "ex": "L'azienda è in trattativa con un fornitore."
+  },
+  {
+    "it": "trattamento",
+    "ja": "扱い、待遇、処置",
+    "ex": "Tutti hanno diritto allo stesso trattamento."
+  },
+  {
+    "it": "trattato",
+    "ja": "条約、専門書",
+    "ex": "I Paesi hanno firmato un trattato."
+  },
+  {
+    "it": "raggiungere un accordo",
+    "ja": "合意に達する",
+    "ex": "Dopo una lunga discussione hanno raggiunto un accordo."
+  },
+  {
+    "it": "trovare un compromesso",
+    "ja": "妥協点を見つける",
+    "ex": "Dobbiamo trovare un compromesso."
+  },
+  {
+    "it": "essere d'accordo",
+    "ja": "同意している",
+    "ex": "Sono d'accordo con te."
   }
 ]
